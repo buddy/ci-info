@@ -289,7 +289,7 @@ export async function getCiAndGitInfo({
 
     const pullRequestNumber =
       isPR && process.env.GITHUB_REF
-        ? Number(process.env.GITHUB_REF.split("/")[2])
+        ? Number(process.env.GITHUB_REF.split("/", 3)[2])
         : undefined;
 
     const branch =

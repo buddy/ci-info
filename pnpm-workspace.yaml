@@ -1,5 +1,8 @@
 packages:
   - "."
 
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  esbuild: true
+
+overrides:
+  vite: ^7.3.8
